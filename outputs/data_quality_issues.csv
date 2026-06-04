@@ -1,0 +1,7 @@
+row_number,field,issue_type,value,suggestion
+3,owner,missing_value,,Fill the required field: owner.
+4,priority,invalid_priority,urgent,"Use one of: low, medium, high."
+4,status,invalid_status,open,"Use one of: new, in_progress, done, blocked."
+5,request_id,duplicate_id,REQ-003,Merge duplicate requests or assign a unique request_id.
+6,department,missing_value,,Fill the required field: department.
+7,status,missing_value,,Fill the required field: status.

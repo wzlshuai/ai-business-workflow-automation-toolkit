@@ -1,0 +1,7 @@
+request_id,owner,department,priority,status
+REQ-001,Alice,Clinical,high,new
+REQ-002,,Operations,medium,in_progress
+REQ-003,Chen,Data,medium,new
+REQ-003,David,Data,low,done
+REQ-004,Eva,,medium,blocked
+REQ-005,Frank,Operations,high,

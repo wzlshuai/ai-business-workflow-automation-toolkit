@@ -1,0 +1,4 @@
+Operations team automation request.
+
+The current workflow requires a manual review of business request CSV files. The team wants an internal automation that can find duplicate request IDs, invalid priority values, and blocked items. High priority issues should be escalated before the next planning meeting.
+

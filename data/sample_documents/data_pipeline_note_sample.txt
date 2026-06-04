@@ -1,0 +1,4 @@
+Real-world data analysis support request.
+
+The analytics team needs a lightweight preprocessing step for request tracking data. The input data may be incomplete and should be cleaned before downstream reporting. The first MVP only needs local CSV processing and a Markdown report.
+

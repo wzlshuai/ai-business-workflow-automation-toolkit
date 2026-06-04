@@ -1,0 +1,4 @@
+Clinical operations team request.
+
+The team wants a small tool to summarize daily patient follow-up notes and identify incomplete records. This is simulated data only and does not contain any real patient information. Some records are missing owner fields and need follow up before weekly review.
+
