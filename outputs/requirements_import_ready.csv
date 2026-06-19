@@ -1,0 +1,6 @@
+﻿requirement_id,title,description,owner,priority,status,acceptance_criteria,due_date,source,analysis_status,import_readiness
+EDM-001,Automate requirement import validation,Validate required fields and produce an import-ready CSV before uploading project requirements to the management tool,Wang Zhenli,high,in_progress,The command produces standardized CSV and issue report with zero unhandled exceptions,2026-07-15,project_team,analyzed,ready
+EDM-002,Generate weekly requirement status report,Create a Markdown summary of status priority overdue items and requirements that still need analysis,Wang Zhenli,medium,approved,Report includes totals distributions risks and recommended actions,2026-07-20,project_manager,analyzed,ready
+EDM-003,Clarify diagnostic log retention,Log retention requirement needs confirmation from the system engineering team,,high,new,,2026-07-05,system_engineering,clarification_needed,needs_review
+EDM-004,Track blocked interface requirement,Track an interface requirement blocked by missing supplier specification,Chen,critical,blocked,The blocker owner and next review date are visible in the generated report,2026-06-10,supplier_meeting,pending,needs_review
+EDM-004,Duplicate requirement for demo,This simulated duplicate demonstrates the duplicate ID quality check,David,medium,new,Review complete,invalid-date,email,pending,needs_review

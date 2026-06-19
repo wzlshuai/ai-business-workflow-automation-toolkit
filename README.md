@@ -1,11 +1,17 @@
-# AI Business Workflow Automation Toolkit
+# Requirements & Business Workflow Automation Toolkit
 
-A lightweight AI-assisted business workflow automation toolkit for document summarization, CSV cleaning, and Markdown report generation.
+A lightweight Python toolkit for requirement backlog validation, import preparation, project reporting, document summarization, and CSV data-quality checks.
 
-This project is designed as a portfolio MVP for AI Engineering Intern roles where the work involves using AI coding tools to build real internal tools, automations, and prototypes for business teams.
+The project simulates a project requirement support workflow: collect requirements, identify incomplete analysis, standardize fields, generate an import-ready CSV for tools such as DOORS or Codebeamer, and produce a review report for the project team.
 
 ## Features
 
+- Validate requirement IDs, titles, owners, descriptions, priorities, statuses, acceptance criteria, and due dates.
+- Detect duplicate IDs, incomplete analysis, weak acceptance criteria, overdue items, blocked items, and invalid values.
+- Generate:
+  - a standardized requirement CSV for import review
+  - a structured issue list with recommended actions
+  - a Markdown requirement analysis and status report
 - Process simulated business documents.
 - Generate document summaries, action items, and risk flags with an offline mock AI helper.
 - Clean business request CSV data.
@@ -37,7 +43,7 @@ The project uses simulated and sanitized data only. It does not include real cli
 python -m venv .venv
 .\.venv\Scripts\activate
 pip install -r requirements.txt
-python main.py --documents data/sample_documents --csv-input data/sample_requests.csv --cleaned-csv outputs/cleaned_requests.csv --issues-csv outputs/data_quality_issues.csv --report outputs/report.md
+python main.py
 ```
 
 Run tests:
@@ -51,12 +57,17 @@ pytest
 - `outputs/cleaned_requests.csv`
 - `outputs/data_quality_issues.csv`
 - `outputs/report.md`
+- `outputs/requirements_import_ready.csv`
+- `outputs/requirements_issues.csv`
+- `outputs/requirements_report.md`
+
+For a role-specific walkthrough, see [`docs/edm_requirement_support_demo.md`](docs/edm_requirement_support_demo.md).
 
 Example report summary:
 
 ```text
-Processed simulated business documents, extracted action items, detected CSV quality issues,
-and generated a workflow report for business stakeholders.
+Validated a simulated project requirement backlog, identified incomplete analysis and delivery
+risks, generated an import-ready CSV, and produced a structured project report.
 ```
 
 ## Project Structure
@@ -73,6 +84,10 @@ ai-business-workflow-automation-toolkit/
       operations_automation_sample.txt
       data_pipeline_note_sample.txt
     sample_requests.csv
+    sample_requirements.csv
+    requirements_template.csv
+  docs/
+    edm_requirement_support_demo.md
   outputs/
     cleaned_requests.csv
     data_quality_issues.csv
@@ -85,6 +100,7 @@ ai-business-workflow-automation-toolkit/
       mock_ai.py
       models.py
       report_writer.py
+      requirement_manager.py
       runner.py
   tests/
     test_csv_cleaner.py
@@ -92,8 +108,8 @@ ai-business-workflow-automation-toolkit/
 
 ## Resume Bullets
 
-- Built a lightweight AI-assisted business workflow automation toolkit in Python, supporting simulated document summarization, action item extraction, CSV data quality checks, and Markdown report generation for internal business workflows.
-- Implemented offline mock AI logic and deterministic CSV validation to demonstrate how AI coding tools can help deliver business-facing internal tools without relying on real private data or API keys.
+- Built a Python requirement workflow tool that validates project backlogs, identifies incomplete analysis, duplicate IDs, weak acceptance criteria, blocked and overdue requirements, and generates import-ready CSV and Markdown status reports.
+- Translated a requirement-support workflow into deterministic automation covering data standardization, issue tracking, delivery-risk reporting, and preparation for tools such as DOORS or Codebeamer.
 
 ## Roadmap
 
@@ -106,4 +122,3 @@ ai-business-workflow-automation-toolkit/
 ## Notes
 
 This project does not claim production clinical data processing, real patient data handling, or enterprise deployment. It is a practical MVP for demonstrating AI-assisted internal tool development.
-

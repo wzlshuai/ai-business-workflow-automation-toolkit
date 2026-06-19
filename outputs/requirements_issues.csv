@@ -1,0 +1,11 @@
+﻿row_number,requirement_id,issue_type,detail,recommended_action
+4,EDM-003,missing_required_field,Required field 'owner' is empty.,Clarify and complete owner before import.
+4,EDM-003,missing_required_field,Required field 'acceptance_criteria' is empty.,Clarify and complete acceptance_criteria before import.
+4,EDM-003,analysis_incomplete,Analysis status is 'clarification_needed'.,Complete requirement analysis or request clarification.
+5,EDM-004,analysis_incomplete,Analysis status is 'pending'.,Complete requirement analysis or request clarification.
+5,EDM-004,overdue_requirement,Due date 2026-06-10 has passed.,Confirm a new due date or escalate the delivery risk.
+6,EDM-004,duplicate_requirement_id,The requirement ID already exists in the backlog.,Merge duplicates or assign a unique requirement ID.
+6,EDM-004,invalid_priority,Unsupported priority: urgent.,"Use low, medium, high, or critical."
+6,EDM-004,invalid_status,Unsupported status: open.,"Use new, in_analysis, approved, in_progress, blocked, or done."
+6,EDM-004,analysis_incomplete,Analysis status is 'pending'.,Complete requirement analysis or request clarification.
+6,EDM-004,invalid_due_date,Invalid due date: invalid-date.,Use YYYY-MM-DD format.

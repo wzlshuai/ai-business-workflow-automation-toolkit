@@ -33,4 +33,26 @@ class CsvCleanResult:
 class WorkflowResult:
     document_summaries: list[DocumentSummary]
     csv_result: CsvCleanResult
+    requirement_result: "RequirementProcessResult | None" = None
 
+
+@dataclass(frozen=True)
+class RequirementIssue:
+    row_number: int
+    requirement_id: str
+    issue_type: str
+    detail: str
+    recommended_action: str
+
+
+@dataclass(frozen=True)
+class RequirementProcessResult:
+    source: str
+    total_requirements: int
+    ready_for_import: int
+    needs_analysis: int
+    blocked: int
+    overdue: int
+    issues: list[RequirementIssue]
+    status_counts: dict[str, int]
+    priority_counts: dict[str, int]
